@@ -8,3 +8,4 @@ using Jenkins, GitHub and AWS EC2.
 - Jenkins
 - Git
 - GitHub
+- jenkins automatic build testing
